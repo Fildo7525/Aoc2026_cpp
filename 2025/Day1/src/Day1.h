@@ -15,3 +15,4 @@ public:
 
 };
 
+constexpr int TEST = 1;

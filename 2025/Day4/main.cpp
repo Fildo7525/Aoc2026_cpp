@@ -37,6 +37,7 @@ int main(int argc, char *argv[])
 
 	};
 
+
 	while (std::getline(input, line)) {
 		warehouse.push_back(line);
 		std::println("{}", line);

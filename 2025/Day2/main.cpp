@@ -24,7 +24,7 @@ int main(int argc, char *argv[])
 	while (std::getline(input, line)) {
 		std::println("Splitting {}", line);
 		auto devided = split(line, ',');
-		for (auto &r : devided) {
+		for (const auto &r : devided) {
 			auto rng = split(r, '-');
 			idRanges.push_back(Range{std::stoull(rng[0]), std::stoull(rng[1])});
 			std::println("Range[.start={}, .end={}]", idRanges.back().start, idRanges.back().end);
